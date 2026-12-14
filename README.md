@@ -62,5 +62,4 @@
   <img src="./cat7-games-light.svg" width="100%" alt="Games" />
 </picture>
 
-<a href="https://twist-of-the-day.vercel.app"><img src="./card-twist-1.svg" width="49%" alt="Twist of the Day. One scrambled cube a day, on Reddit." /></a>
-<a href="https://stickmath.com"><img src="./card-stickmath-r8.svg" width="49%" alt="Stick Math. A matchstick puzzle game. Move one stick to fix the equation." /></a>
+<a href="https://stickmath.com"><img src="./card-stickmath-r9.svg" width="49%" alt="Stick Math. A matchstick puzzle game. Move one stick to fix the equation." /></a>
