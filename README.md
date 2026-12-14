@@ -24,17 +24,17 @@
   <img src="./cat5-hw-light.svg" width="100%" alt="Hardware and robotics" />
 </picture>
 
-<a href="https://mindcontrol-site.vercel.app"><img src="./card-mindcontrol-2.svg" width="49%" alt="MindControl. Think on. The light turns on." /></a>
+<a href="https://mindcontrol-site.vercel.app"><img src="./card-mindcontrol-3.svg" width="49%" alt="MindControl. Think on. The light turns on." /></a>
 <a href="https://proton-site-alpha.vercel.app"><img src="./card-proton-2.svg" width="49%" alt="Proton. A robot that loads flow cells for you." /></a>
 <a href="https://honeywell-site.vercel.app"><img src="./card-tars-2.svg" width="49%" alt="TARS Powder Robot. Clears metal powder so people do not have to." /></a>
-<a href="https://infusafe-qnx.vercel.app"><img src="./card-infusafe-1.svg" width="49%" alt="InfuSafe. A safety guard for chemo pumps, built on QNX." /></a>
+<a href="https://infusafe-qnx.vercel.app"><img src="./card-infusafe-2.svg" width="49%" alt="InfuSafe. A safety guard for chemo pumps, built on QNX." /></a>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./cat5-ai-dark.svg" />
   <img src="./cat5-ai-light.svg" width="100%" alt="AI projects" />
 </picture>
 
-<a href="https://pickcheck.vercel.app"><img src="./card-pickcheck-5.svg" width="49%" alt="PickCheck. Stops the wrong drug before the drawer opens." /></a>
+<a href="https://pickcheck.vercel.app"><img src="./card-pickcheck-6.svg" width="49%" alt="PickCheck. Stops the wrong drug before the drawer opens." /></a>
 <a href="https://safechange-codegeist.vercel.app"><img src="./card-safechange-5.svg" width="49%" alt="SafeChange. A safety check for medical device code." /></a>
 <a href="https://fema-dassh-site.vercel.app"><img src="./card-fema-5.svg" width="49%" alt="FEMA DASSH. Every disaster report, ranked by need." /></a>
 
